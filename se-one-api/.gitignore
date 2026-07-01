@@ -1,0 +1,7 @@
+SeOne.Api/seone.db
+SeOne.Api/seone.db-shm
+SeOne.Api/seone.db-wal
+*.user
+bin/
+obj/
+.vs/

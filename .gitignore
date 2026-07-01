@@ -1,0 +1,19 @@
+.DS_Store
+*.log
+
+# Frontend
+se-one/node_modules/
+se-one/.next/
+se-one/out/
+se-one/.vercel/
+se-one/.env
+se-one/.env.local
+se-one/.env.*.local
+
+# Backend
+se-one-api/**/bin/
+se-one-api/**/obj/
+se-one-api/**/.vs/
+se-one-api/SeOne.Api/seone.db
+se-one-api/SeOne.Api/seone.db-shm
+se-one-api/SeOne.Api/seone.db-wal
